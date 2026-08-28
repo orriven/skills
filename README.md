@@ -6,7 +6,7 @@ Agent Skills that teach an AI coding agent — Claude Code, Claude.ai, Cursor, o
 
 ## Install
 
-**Claude Code — as a plugin (skills + the orriven MCP server in one step):**
+**Claude Code — as a plugin (skills + the orriven MCP server + the help-center docs MCP in one step):**
 
 ```text
 /plugin marketplace add orriven/skills
@@ -38,6 +38,7 @@ claude mcp add --transport http orriven https://api.orriven.com/mcp
 | `orriven-hosted-pages` | How the site and orriven's hosted pages (checkout, order, entry pass, certificate, surveys, lead desk, promotion links) divide the work, and the exact contracts between them. |
 | `orriven-platform-knowledge` | The platform in one page: concepts, the two keys and two APIs, the rules that bite, errors, money, versions, rate limits, where the full docs live. |
 | `orriven-verify` | Run `scripts/verify.mjs` against the project and the live APIs, then walk the manual acceptance list, before calling the site done. |
+| `orriven-console-guide` | Answer "how do I do X in the console" from the help center — route the question, read the page (docs MCP, `llms.txt`, or the page's `.md`), give console steps with prerequisites and the rules that bite. Stripe, Salesforce, SSO, tickets, agenda, housing, check-in, everything. |
 
 ## A typical session
 
@@ -63,6 +64,7 @@ skills/<name>/    SKILL.md + references/ + assets/ + scripts/
 - Developer API: `https://openapi.orriven.com/v1` — spec at `/openapi.json`, docs at `/docs`.
 - Storefront API: `https://openapi.orriven.com/storefront/v1` — spec at `/storefront/openapi.json`.
 - MCP server: `https://api.orriven.com/mcp`.
+- Help-center docs MCP (search + read, no login): `https://docs.orriven.com/mcp`; `https://docs.orriven.com/llms.txt`; any page as `.md`.
 - Hosted pages: `https://pages.orriven.com`.
 
 Issues and suggestions: open an issue in this repository.

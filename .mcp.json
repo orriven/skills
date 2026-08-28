@@ -3,6 +3,10 @@
     "orriven": {
       "type": "http",
       "url": "https://api.orriven.com/mcp"
+    },
+    "orriven-docs": {
+      "type": "http",
+      "url": "https://docs.orriven.com/mcp"
     }
   }
 }
