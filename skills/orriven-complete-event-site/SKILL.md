@@ -1,5 +1,6 @@
 ---
 name: orriven-complete-event-site
+license: MIT
 description: The definition of a complete event website on orriven — every page a launch-ready site must, should and may have, each with its data source (catalog, site content, hosted page) and an acceptance check. Use when planning or reviewing an event site, when the user asks "what pages do I need", "is the site complete", or before running orriven-verify.
 ---
 

@@ -68,3 +68,7 @@ skills/<name>/    SKILL.md + references/ + assets/ + scripts/
 - Hosted pages: `https://pages.orriven.com`.
 
 Issues and suggestions: open an issue in this repository.
+
+## License
+
+[MIT](./LICENSE) — copy the skills into any project, commercial or not.

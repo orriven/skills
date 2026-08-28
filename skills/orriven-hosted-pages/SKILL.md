@@ -1,5 +1,6 @@
 ---
 name: orriven-hosted-pages
+license: MIT
 description: How an organizer's site and orriven's hosted pages (checkout, order page, entry pass with wallet passes, certificate, surveys, lead desk, promotion short links) divide the work — the "hybrid" portal — with the exact URL, parameter and email-gate contracts between them. Use when wiring checkout returns, deciding what the site should not build, explaining the buyer's journey, or handling ?code= / ?pl= links.
 ---
 

@@ -1,5 +1,6 @@
 ---
 name: orriven-project-setup
+license: MIT
 description: Bind a website project to one orriven Business Unit and one event — create the publishable key (and, if needed, the secret key) through the MCP server, choose the event, write .env.local and orriven.site.json, register the site address on the event. Use right after orriven-connect when starting an event site, when adding orriven to an existing Next.js project, or when the user asks to "set up orriven for this project" / "绑定业务单元".
 ---
 

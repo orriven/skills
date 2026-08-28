@@ -16,5 +16,6 @@
     "mcp"
   ],
   "mcpServers": "./.mcp.json",
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "license": "MIT"
 }

@@ -1,5 +1,6 @@
 ---
 name: orriven-platform-knowledge
+license: MIT
 description: The orriven event platform in one page for an agent — concepts (organization, Business Unit, event, registration, attendee vs contact, order, perk), the two credentials and two APIs (secret osk_ on /v1, publishable opk_ on /storefront/v1) plus the MCP server, the rules that bite (404-not-403, no public counts, minor-unit money, draft-first lifecycles, idempotent repeats), the error envelope, versioning, rate limits, and where the full documentation lives. Load whenever orriven is involved and the platform is unfamiliar, or to answer "how does orriven work" questions.
 ---
 

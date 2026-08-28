@@ -1,5 +1,6 @@
 ---
 name: orriven-connect
+license: MIT
 description: Connect the agent to orriven (the event platform) through its MCP server — OAuth login as the organizer, approved once in the console — then discover the organizations and Business Units the account can work in, with the orriven CLI as the fallback. Use before any orriven task that needs an API key, a Business Unit id, or the organizer's identity; use again whenever an orriven tool answers 401 or "Business unit not found".
 ---
 

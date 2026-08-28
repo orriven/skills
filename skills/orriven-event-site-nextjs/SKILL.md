@@ -1,5 +1,6 @@
 ---
 name: orriven-event-site-nextjs
+license: MIT
 description: Build an organizer's event website with Next.js (App Router) on top of orriven — server-rendered catalog from the Storefront API, browser-side checkout sessions that hand buyers to orriven's hosted checkout, the return page, redemption-code and promotion-link handling, i18n, and an optional server-side "my tickets" area — with copy-ready templates. Use when asked to build, scaffold, or extend an event site / ticket page / registration page on orriven, or to "vibe code" an event page.
 ---
 

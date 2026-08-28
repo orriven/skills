@@ -1,5 +1,6 @@
 ---
 name: orriven-verify
+license: MIT
 description: Verify an orriven event site end to end before calling it done — run scripts/verify.mjs (env and key sanity, storefront and Developer API checks, origin allowlist, event published, siteUrl wiring, every required route responding with the catalog's data, a throw-away checkout session that proves the hosted handoff) and then walk the manual acceptance list (a real free-ticket purchase, the ticket email, the entry pass, the return page). Use after building or changing the site, before deploying, and whenever the user asks "is it complete / does it work".
 ---
 

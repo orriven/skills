@@ -1,5 +1,6 @@
 ---
 name: orriven-console-guide
+license: MIT
 description: Answer "how do I do X in orriven" as a documentation-backed guide — find the right help-center page, read it, and give the organizer numbered console steps with prerequisites and the rules that bite. Covers every console feature (creating tickets, agenda, add-ons, bundles, offers, refund policies, perks, attendees, check-in and badges, exhibition, housing, email and automations, surveys, promotion, reports, connecting Stripe, Salesforce, SSO, data privacy, members and roles, API keys and webhooks). Use for any question about operating the orriven console or dashboard, in English or Chinese, even when the answer seems obvious — the docs are the source of truth, not memory.
 ---
 
