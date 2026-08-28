@@ -1,0 +1,21 @@
+{
+  "$schema": "https://github.com/orriven/skills/blob/main/skills/orriven-project-setup/assets/orriven.site.schema.json",
+  "organization": { "id": "org_id", "name": "Acme" },
+  "workspace": { "id": "workspace_id", "name": "Events" },
+  "event": { "id": "event_id_or_null", "publicId": "event_public_id", "name": "Spring Summit 2026" },
+  "siteUrl": "https://summit.example.com/",
+  "locales": ["en"],
+  "requiredRoutes": [
+    "/",
+    "/tickets",
+    "/agenda",
+    "/speakers",
+    "/venue",
+    "/sponsors",
+    "/faq",
+    "/thanks",
+    "/privacy",
+    "/terms"
+  ],
+  "optionalRoutes": ["/exhibitors", "/my-tickets"]
+}

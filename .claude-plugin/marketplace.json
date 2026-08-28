@@ -1,0 +1,18 @@
+{
+  "name": "orriven",
+  "owner": { "name": "orriven", "url": "https://orriven.com" },
+  "metadata": {
+    "description": "Skills and the MCP server for building event websites on orriven.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "orriven",
+      "source": "./",
+      "description": "Build a complete event website on orriven: MCP login, Business Unit binding, a Next.js site, hosted pages, verification.",
+      "version": "0.1.0",
+      "category": "development",
+      "keywords": ["orriven", "events", "ticketing", "nextjs", "mcp"]
+    }
+  ]
+}

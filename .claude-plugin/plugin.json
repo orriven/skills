@@ -1,0 +1,20 @@
+{
+  "name": "orriven",
+  "version": "0.1.0",
+  "description": "Build a complete event website on orriven: MCP login, Business Unit binding, a Next.js site against the Storefront/Developer APIs, hosted checkout and entry passes, and end-to-end verification.",
+  "author": {
+    "name": "orriven",
+    "url": "https://orriven.com"
+  },
+  "homepage": "https://docs.orriven.com/en/agent/overview",
+  "repository": "https://github.com/orriven/skills",
+  "keywords": [
+    "orriven",
+    "events",
+    "ticketing",
+    "nextjs",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/"
+}

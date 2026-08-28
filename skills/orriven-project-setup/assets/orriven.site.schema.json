@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "orriven.site.json",
+  "type": "object",
+  "required": ["workspace", "event", "requiredRoutes"],
+  "properties": {
+    "organization": { "type": "object", "properties": { "id": { "type": "string" }, "name": { "type": "string" } } },
+    "workspace": { "type": "object", "required": ["id"], "properties": { "id": { "type": "string" }, "name": { "type": "string" } } },
+    "event": { "type": "object", "required": ["publicId"], "properties": { "id": { "type": ["string", "null"] }, "publicId": { "type": "string" }, "name": { "type": "string" } } },
+    "siteUrl": { "type": "string", "format": "uri" },
+    "locales": { "type": "array", "items": { "type": "string" } },
+    "requiredRoutes": { "type": "array", "items": { "type": "string", "pattern": "^/" } },
+    "optionalRoutes": { "type": "array", "items": { "type": "string", "pattern": "^/" } }
+  }
+}
