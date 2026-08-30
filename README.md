@@ -1,6 +1,6 @@
 # orriven skills
 
-Agent Skills that teach an AI coding agent — Claude Code, Claude.ai, Cursor, or anything that reads `SKILL.md` — how to build an event website on top of [orriven](https://orriven.com): log in through orriven's MCP server, bind a project to a Business Unit, scaffold a complete Next.js event site against the Storefront and Developer APIs, hand buyers to orriven's hosted checkout / order / entry-pass pages, and verify the result end to end.
+Agent Skills that teach an AI coding agent — Claude Code, Claude.ai, Cursor, or anything that reads `SKILL.md` — how to build an event website on top of [orriven](https://orriven.com): log in through orriven's MCP server, bind a project to a Business Unit, scaffold a complete Next.js event site against the Storefront and Developer APIs (or put the event on a WordPress site with the official plugin), hand buyers to orriven's hosted checkout / order / entry-pass pages, and verify the result end to end.
 
 > **为主办方准备的技能包。** 装上之后，你的 Agent 就知道如何登录 orriven、把项目绑到你的业务单元、用 Next.js 搭一个「完备的活动页面」、与 orriven 托管页面（结账、订单、入场凭证）配合，并自动跑一遍校验。直接对 Agent 说「用 orriven 给 Spring Summit 搭一个活动站」即可。
 
@@ -34,6 +34,7 @@ claude mcp add --transport http orriven https://api.orriven.com/mcp
 | `orriven-connect` | Log in as the organizer through the MCP server (OAuth, approved once in the console), discover organizations and Business Units, fall back to the CLI. |
 | `orriven-project-setup` | Bind a project to one Business Unit and one event: create the keys, write `.env.local` and `orriven.site.json`, register the site address. |
 | `orriven-event-site-nextjs` | Build the site with Next.js (App Router): server-rendered catalog, browser-side checkout sessions, the return page, `?code=` / `?pl=` handling, i18n, an optional "my tickets" area. Ships copy-ready templates. |
+| `orriven-event-site-wordpress` | Put the event on a WordPress site with the official plugin (github.com/orriven/wordpress): key + origin, settings, the shortcodes/blocks for tickets, agenda, speakers, sponsors, countdown and the return page, theme overrides, webhooks, verification. Elementor / block themes / WPML / WooCommerce-present sites included. |
 | `orriven-complete-event-site` | The definition of a **complete** event site — every page it must, should and may have, with the data source and acceptance check for each. |
 | `orriven-hosted-pages` | How the site and orriven's hosted pages (checkout, order, entry pass, certificate, surveys, lead desk, promotion links) divide the work, and the exact contracts between them. |
 | `orriven-platform-knowledge` | The platform in one page: concepts, the two keys and two APIs, the rules that bite, errors, money, versions, rate limits, where the full docs live. |
